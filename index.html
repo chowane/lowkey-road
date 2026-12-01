@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>고속도로 편의정보 | 교통상황·휴게소·주유소·통행료</title>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9883814622945775" crossorigin="anonymous"></script>
+  <meta name="description" content="고속도로 교통상황·CCTV·휴게소·주유소·전기차 충전소·통행료 공식 서비스 바로가기. 국가교통정보센터·한국도로공사·오피넷·무공해차 통합누리집 안내.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://chowane.github.io/lowkey-road/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="고속도로 편의정보 | 교통상황·휴게소·주유소·통행료">
+  <meta property="og:description" content="고속도로 교통상황·CCTV·휴게소·주유소·전기차 충전소·통행료 공식 서비스 바로가기 안내.">
+  <meta property="og:url" content="https://chowane.github.io/lowkey-road/">
+  <meta property="og:locale" content="ko_KR">
+  <script src="https://cdn.tailwindcss.com/3.4.1"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Noto Sans KR', sans-serif; box-sizing: border-box; }
+    html { overflow-x: hidden; }
+    body { overflow-x: hidden; width: 100%; }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+    .content-wrap { width: 100%; max-width: 512px; margin-left: auto; margin-right: auto; overflow-x: hidden; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "고속도로 실시간 교통상황은 어디서 확인하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "국가교통정보센터(its.go.kr)에서 고속도로 실시간 교통정보와 CCTV 영상을 무료로 확인할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "고속도로 휴게소 정보는 어디서 확인하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "한국도로공사 공식 사이트(ex.co.kr)에서 고속도로 휴게소 위치·편의시설·영업시간 등을 확인할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "고속도로 주유소 유가 정보는 어디서 확인하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "한국석유공사에서 운영하는 오피넷(opinet.co.kr)에서 고속도로를 포함한 전국 주유소 실시간 유가를 확인할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "고속도로 전기차 충전소 위치는 어떻게 찾나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "환경부에서 운영하는 무공해차 통합누리집(ev.or.kr)에서 고속도로 전기차·수소차 충전소 위치와 운영 현황을 확인할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "고속도로 통행료는 어디서 조회하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "한국도로공사 하이패스 홈페이지(hipass.co.kr) 또는 한국도로공사 공식 사이트(ex.co.kr)에서 출발지와 목적지 간 통행료를 조회할 수 있습니다."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "통행료 미납 조회는 어디서 하나요?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "통행료 미납 조회 및 납부는 반드시 한국도로공사 하이패스 공식 사이트(hipass.co.kr)에서만 이용하세요. 비공식 사이트 이용 시 피해가 발생할 수 있습니다."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+  <!-- 비공식 안내 배너 -->
+  <div class="bg-yellow-50 border-b border-yellow-200 w-full">
+    <p class="max-w-lg mx-auto px-4 py-2 text-xs text-yellow-800 text-center leading-snug">
+      ⚠️ 이 사이트는 공식 기관과 무관한 비공식 편의 안내 사이트입니다. 정확한 정보는 각 공식 사이트에서 확인하세요.
+    </p>
+  </div>
+
+  <div class="content-wrap px-4 py-5">
+
+    <!-- 헤더 -->
+    <header class="mb-5">
+      <h1 class="text-xl font-bold text-gray-900">🛣️ 고속도로 편의정보</h1>
+      <p class="text-sm text-gray-500 mt-1">교통상황 · 휴게소 · 주유소 · 통행료 공식 서비스 안내</p>
+    </header>
+
+    <!-- 탭 네비게이션 -->
+    <nav style="display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%;margin-bottom:1.25rem;" role="tablist" aria-label="섹션 메뉴">
+      <button id="btn-traffic" class="tab-btn"
+              style="min-width:0;width:100%;font-size:0.75rem;font-weight:600;padding:0.5rem 0.25rem;border-radius:0.5rem;border:1px solid #1d4ed8;background:#1d4ed8;color:#fff;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+              data-tab="traffic" role="tab" aria-selected="true" aria-controls="tab-traffic">🗺️ 교통·CCTV</button>
+      <button id="btn-rest" class="tab-btn"
+              style="min-width:0;width:100%;font-size:0.75rem;font-weight:600;padding:0.5rem 0.25rem;border-radius:0.5rem;border:1px solid #e5e7eb;background:#fff;color:#4b5563;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+              data-tab="rest" role="tab" aria-selected="false" aria-controls="tab-rest">🏪 휴게소</button>
+      <button id="btn-fuel" class="tab-btn"
+              style="min-width:0;width:100%;font-size:0.75rem;font-weight:600;padding:0.5rem 0.25rem;border-radius:0.5rem;border:1px solid #e5e7eb;background:#fff;color:#4b5563;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+              data-tab="fuel" role="tab" aria-selected="false" aria-controls="tab-fuel">⛽ 주유·충전</button>
+      <button id="btn-toll" class="tab-btn"
+              style="min-width:0;width:100%;font-size:0.75rem;font-weight:600;padding:0.5rem 0.25rem;border-radius:0.5rem;border:1px solid #e5e7eb;background:#fff;color:#4b5563;cursor:pointer;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+              data-tab="toll" role="tab" aria-selected="false" aria-controls="tab-toll">💳 통행료</button>
+    </nav>
+
+    <!-- 교통상황·CCTV -->
+    <section id="tab-traffic" class="tab-panel active" role="tabpanel" aria-labelledby="btn-traffic">
+      <h2 class="text-base font-semibold text-gray-800 mb-2">교통상황 · CCTV</h2>
+      <p class="text-sm text-gray-600 mb-4">고속도로 실시간 교통정보와 CCTV는 공식 서비스에서 확인하세요. 이 사이트는 실시간 데이터를 제공하지 않습니다.</p>
+
+      <div class="space-y-3">
+        <a href="https://www.its.go.kr" target="_blank" rel="noopener noreferrer"
+           class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+          <span class="text-2xl flex-shrink-0" aria-hidden="true">🗺️</span>
+          <div class="min-w-0 flex-1">
+            <div class="font-semibold text-gray-800 text-sm">국가교통정보센터</div>
+            <div class="text-xs text-gray-500 mt-0.5">실시간 교통상황 · CCTV 영상 · 소요시간 조회</div>
+            <div class="text-xs text-blue-600 mt-0.5">its.go.kr</div>
+          </div>
+          <span class="text-gray-400 flex-shrink-0" aria-hidden="true">›</span>
+        </a>
+
+        <a href="https://www.ex.co.kr" target="_blank" rel="noopener noreferrer"
+           class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+          <span class="text-2xl flex-shrink-0" aria-hidden="true">🏢</span>
+          <div class="min-w-0 flex-1">
+            <div class="font-semibold text-gray-800 text-sm">한국도로공사</div>
+            <div class="text-xs text-gray-500 mt-0.5">고속도로 교통상황 · 공사정보 · 긴급연락</div>
+            <div class="text-xs text-blue-600 mt-0.5">ex.co.kr</div>
+          </div>
+          <span class="text-gray-400 flex-shrink-0" aria-hidden="true">›</span>
+        </a>
+      </div>
+
+      <div class="mt-4 p-3 bg-blue-50 rounded-xl text-xs text-blue-700 leading-relaxed">
+        <strong>이용 방법</strong><br>
+        국가교통정보센터에서 지도 또는 노선별로 교통 흐름을 확인할 수 있습니다. CCTV 영상은 별도 로그인 없이 이용 가능합니다.
+      </div>
+    </section>
+
+    <!-- 휴게소 -->
+    <section id="tab-rest" class="tab-panel" role="tabpanel" aria-labelledby="btn-rest">
+      <h2 class="text-base font-semibold text-gray-800 mb-2">휴게소 목록</h2>
+      <div class="relative mb-3">
+        <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none text-sm" aria-hidden="true">🔍</span>
+        <input type="search" id="rest-search" placeholder="휴게소명 · 노선명 검색" autocomplete="off"
+          style="width:100%;padding:8px 10px 8px 32px;font-size:13px;border:1px solid #e5e7eb;border-radius:12px;background:#fff;box-sizing:border-box;"
+          aria-label="휴게소 검색">
+      </div>
+      <p id="rest-count" class="text-xs text-gray-500 mb-3">전체 215곳 · 30개 노선</p>
+      <div id="rest-list"></div>
+      <div class="mt-6 p-3 bg-blue-50 rounded-xl text-xs text-blue-700 leading-relaxed">
+        <strong>데이터 출처</strong><br>
+        <a href="https://www.data.go.kr/data/15164198/fileData.do" target="_blank" rel="noopener noreferrer" class="underline">공공데이터포털 — 한국도로공사_휴게소 현황</a> · 이용허락범위 제한 없음 · 기준일: 2026-08-28
+      </div>
+    </section>
+
+    <!-- 주유소·충전소 -->
+    <section id="tab-fuel" class="tab-panel" role="tabpanel" aria-labelledby="btn-fuel">
+      <h2 class="text-base font-semibold text-gray-800 mb-2">주유소 · 전기차 충전소</h2>
+      <p class="text-sm text-gray-600 mb-4">실시간 유가 및 충전기 현황은 공식 서비스에서 확인하세요. 이 사이트는 실시간 데이터를 제공하지 않습니다.</p>
+
+      <div class="space-y-3">
+        <a href="https://www.opinet.co.kr" target="_blank" rel="noopener noreferrer"
+           class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+          <span class="text-2xl flex-shrink-0" aria-hidden="true">⛽</span>
+          <div class="min-w-0 flex-1">
+            <div class="font-semibold text-gray-800 text-sm">오피넷 (한국석유공사)</div>
+            <div class="text-xs text-gray-500 mt-0.5">주유소별 실시간 유가 · 위치 조회</div>
+            <div class="text-xs text-blue-600 mt-0.5">opinet.co.kr</div>
+          </div>
+          <span class="text-gray-400 flex-shrink-0" aria-hidden="true">›</span>
+        </a>
+
+        <a href="https://www.ev.or.kr" target="_blank" rel="noopener noreferrer"
+           class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+          <span class="text-2xl flex-shrink-0" aria-hidden="true">🔋</span>
+          <div class="min-w-0 flex-1">
+            <div class="font-semibold text-gray-800 text-sm">무공해차 통합누리집 (환경부)</div>
+            <div class="text-xs text-gray-500 mt-0.5">전기차 · 수소차 충전소 위치 · 운영 현황</div>
+            <div class="text-xs text-blue-600 mt-0.5">ev.or.kr</div>
+          </div>
+          <span class="text-gray-400 flex-shrink-0" aria-hidden="true">›</span>
+        </a>
+      </div>
+
+      <div class="mt-4 p-3 bg-green-50 rounded-xl text-xs text-green-700 leading-relaxed">
+        <strong>이용 방법</strong><br>
+        오피넷에서 고속도로 주유소를 선택하면 주유소별 현재 유가를 비교할 수 있습니다. 무공해차 통합누리집에서는 고속도로 충전소를 지도로 확인하세요.
+      </div>
+    </section>
+
+    <!-- 통행료 -->
+    <section id="tab-toll" class="tab-panel" role="tabpanel" aria-labelledby="btn-toll">
+      <h2 class="text-base font-semibold text-gray-800 mb-2">통행료</h2>
+      <p class="text-sm text-gray-600 mb-4">통행료 조회 및 미납 납부는 한국도로공사 공식 서비스를 이용하세요.</p>
+
+      <div class="space-y-3">
+        <a href="https://www.hipass.co.kr" target="_blank" rel="noopener noreferrer"
+           class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+          <span class="text-2xl flex-shrink-0" aria-hidden="true">💳</span>
+          <div class="min-w-0 flex-1">
+            <div class="font-semibold text-gray-800 text-sm">하이패스 (한국도로공사)</div>
+            <div class="text-xs text-gray-500 mt-0.5">통행료 조회 · 미납 납부 · 하이패스 충전</div>
+            <div class="text-xs text-blue-600 mt-0.5">hipass.co.kr</div>
+          </div>
+          <span class="text-gray-400 flex-shrink-0" aria-hidden="true">›</span>
+        </a>
+
+        <a href="https://www.ex.co.kr" target="_blank" rel="noopener noreferrer"
+           class="flex items-center gap-3 p-4 bg-white rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-shadow">
+          <span class="text-2xl flex-shrink-0" aria-hidden="true">🏢</span>
+          <div class="min-w-0 flex-1">
+            <div class="font-semibold text-gray-800 text-sm">한국도로공사</div>
+            <div class="text-xs text-gray-500 mt-0.5">출발지 · 목적지 통행료 계산 서비스</div>
+            <div class="text-xs text-blue-600 mt-0.5">ex.co.kr</div>
+          </div>
+          <span class="text-gray-400 flex-shrink-0" aria-hidden="true">›</span>
+        </a>
+      </div>
+
+      <div class="mt-4 p-3 bg-red-50 rounded-xl text-xs text-red-700 leading-relaxed">
+        <strong>⚠️ 미납 조회 주의</strong><br>
+        통행료 미납 조회·납부는 반드시 한국도로공사 공식 하이패스 사이트(hipass.co.kr)에서만 하세요. 비공식 사이트 이용 시 피해가 발생할 수 있습니다.
+      </div>
+    </section>
+
+    <!-- FAQ 섹션 (화면 표시, 구조화 데이터와 일치) -->
+    <section class="pb-8">
+    <h2 class="text-sm font-semibold text-gray-700 mb-3">자주 묻는 질문</h2>
+    <div class="space-y-2">
+
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+        <summary class="px-4 py-3 text-sm text-gray-700 cursor-pointer select-none font-medium">
+          고속도로 실시간 교통상황은 어디서 확인하나요?
+        </summary>
+        <p class="px-4 pb-3 text-sm text-gray-500">
+          국가교통정보센터(its.go.kr)에서 고속도로 실시간 교통정보와 CCTV 영상을 무료로 확인할 수 있습니다.
+        </p>
+      </details>
+
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+        <summary class="px-4 py-3 text-sm text-gray-700 cursor-pointer select-none font-medium">
+          고속도로 휴게소 정보는 어디서 확인하나요?
+        </summary>
+        <p class="px-4 pb-3 text-sm text-gray-500">
+          한국도로공사 공식 사이트(ex.co.kr)에서 고속도로 휴게소 위치·편의시설·영업시간 등을 확인할 수 있습니다.
+        </p>
+      </details>
+
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+        <summary class="px-4 py-3 text-sm text-gray-700 cursor-pointer select-none font-medium">
+          고속도로 주유소 유가 정보는 어디서 확인하나요?
+        </summary>
+        <p class="px-4 pb-3 text-sm text-gray-500">
+          한국석유공사에서 운영하는 오피넷(opinet.co.kr)에서 고속도로를 포함한 전국 주유소 실시간 유가를 확인할 수 있습니다.
+        </p>
+      </details>
+
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+        <summary class="px-4 py-3 text-sm text-gray-700 cursor-pointer select-none font-medium">
+          고속도로 전기차 충전소 위치는 어떻게 찾나요?
+        </summary>
+        <p class="px-4 pb-3 text-sm text-gray-500">
+          환경부에서 운영하는 무공해차 통합누리집(ev.or.kr)에서 고속도로 전기차·수소차 충전소 위치와 운영 현황을 확인할 수 있습니다.
+        </p>
+      </details>
+
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+        <summary class="px-4 py-3 text-sm text-gray-700 cursor-pointer select-none font-medium">
+          고속도로 통행료는 어디서 조회하나요?
+        </summary>
+        <p class="px-4 pb-3 text-sm text-gray-500">
+          한국도로공사 하이패스 홈페이지(hipass.co.kr) 또는 한국도로공사 공식 사이트(ex.co.kr)에서 출발지와 목적지 간 통행료를 조회할 수 있습니다.
+        </p>
+      </details>
+
+      <details class="bg-white border border-gray-200 rounded-xl overflow-hidden">
+        <summary class="px-4 py-3 text-sm text-gray-700 cursor-pointer select-none font-medium">
+          통행료 미납 조회는 어디서 하나요?
+        </summary>
+        <p class="px-4 pb-3 text-sm text-gray-500">
+          통행료 미납 조회 및 납부는 반드시 한국도로공사 하이패스 공식 사이트(hipass.co.kr)에서만 이용하세요. 비공식 사이트 이용 시 피해가 발생할 수 있습니다.
+        </p>
+      </details>
+
+    </div>
+  </section>
+
+    <!-- 푸터 -->
+    <footer class="mt-8 pt-4 border-t border-gray-200 text-center">
+      <p class="text-xs text-gray-400">이 사이트는 개인이 운영하는 비공식 편의 안내 사이트입니다.</p>
+      <p class="text-xs text-gray-400 mt-0.5">공식 기관과 무관하며 광고 수익이 발생할 수 있습니다.</p>
+      <p class="text-xs text-gray-400 mt-1">
+        <a href="privacy.html" class="underline">개인정보처리방침</a>
+        &middot; &copy; 2026 고속도로 편의정보
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    // 휴게소 데이터 (한국도로공사, 기준일: 2026-08-28, 이용허락범위 제한 없음)
+    (function(){
+      var RESTS=[{"n":"강릉(강릉)","r":"영동선","t":"임대"},{"n":"강릉(인천)","r":"영동선","t":"임대"},{"n":"강천산(광주)","r":"광주대구선","t":"임대"},{"n":"강천산(대구)","r":"광주대구선","t":"임대"},{"n":"거창(광주)","r":"광주대구선","t":"임대"},{"n":"거창(대구)","r":"광주대구선","t":"임대"},{"n":"건천(부산)","r":"경부선","t":"임대"},{"n":"건천(서울)","r":"경부선","t":"임대"},{"n":"경산(서울)","r":"경부선","t":"임대"},{"n":"경주(부산)","r":"경부선","t":"임대"},{"n":"고삼호수","r":"세종포천선","t":"민자"},{"n":"고성공룡나라(대전)","r":"대전통영선","t":"임대"},{"n":"고성공룡나라(통영)","r":"대전통영선","t":"임대"},{"n":"고창고인돌(목포)","r":"서해안선","t":"임대"},{"n":"고창고인돌(서울)","r":"서해안선","t":"임대"},{"n":"곡성(순천)","r":"호남선","t":"임대"},{"n":"곡성(천안)","r":"호남선","t":"임대"},{"n":"공주(당진)","r":"당진영덕선","t":"임대"},{"n":"공주(대전)","r":"당진영덕선","t":"임대"},{"n":"괴산(양평)","r":"중부내륙선","t":"임대"},{"n":"괴산(창원)","r":"중부내륙선","t":"임대"},{"n":"구리(일산)","r":"수도권제1순환선","t":"임대"},{"n":"구정(삼척)","r":"동해선","t":"임대"},{"n":"구정(속초)","r":"동해선","t":"임대"},{"n":"군산(목포)","r":"서해안선","t":"임대"},{"n":"군산(서울)","r":"서해안선","t":"임대"},{"n":"군위(부산)","r":"중앙선","t":"임대"},{"n":"군위(춘천)","r":"중앙선","t":"임대"},{"n":"금강(부산)","r":"경부선","t":"민간"},{"n":"금산인삼랜드(대전)","r":"대전통영선","t":"임대"},{"n":"금산인삼랜드(통영)","r":"대전통영선","t":"임대"},{"n":"금왕(제천)","r":"평택제천선","t":"임대"},{"n":"금왕(평택)","r":"평택제천선","t":"임대"},{"n":"기흥(부산)","r":"경부선","t":"임대"},{"n":"김제(새만금)","r":"새만금포항선","t":"임대"},{"n":"김제(전주)","r":"새만금포항선","t":"임대"},{"n":"김천(부산)","r":"경부선","t":"임대"},{"n":"김천(서울)","r":"경부선","t":"임대"},{"n":"김해금관가야","r":"부산외곽순환선","t":"임대"},{"n":"남성주참외(양평)","r":"중부내륙선","t":"임대"},{"n":"남성주참외(창원)","r":"중부내륙선","t":"임대"},{"n":"남한강","r":"중부내륙선","t":"임대"},{"n":"내린천","r":"서울양양선","t":"임대"},{"n":"논공(광주)","r":"광주대구선","t":"임대"},{"n":"논공(대구)","r":"광주대구선","t":"임대"},{"n":"단양팔경(부산)","r":"중앙선","t":"임대"},{"n":"단양팔경(춘천)","r":"중앙선","t":"임대"},{"n":"대천(목포)","r":"서해안선","t":"임대"},{"n":"대천(서울)","r":"서해안선","t":"임대"},{"n":"덕유산(대전)","r":"대전통영선","t":"임대"},{"n":"덕유산(통영)","r":"대전통영선","t":"임대"},{"n":"덕평","r":"영동선","t":"민자"},{"n":"동명(부산)","r":"중앙선","t":"임대"},{"n":"동명(춘천)","r":"중앙선","t":"임대"},{"n":"동해(삼척)","r":"동해선","t":"임대"},{"n":"마장","r":"중부선","t":"민자"},{"n":"망향(부산)","r":"경부선","t":"임대"},{"n":"매송(목포)","r":"서해안선","t":"민자"},{"n":"매송(서울)","r":"서해안선","t":"민자"},{"n":"문경(양평)","r":"중부내륙선","t":"전문업종임대"},{"n":"문경(창원)","r":"중부내륙선","t":"임대"},{"n":"문막(강릉)","r":"영동선","t":"임대"},{"n":"문막(인천)","r":"영동선","t":"전문업종임대"},{"n":"문산(순천)","r":"남해선","t":"임대"},{"n":"문의청남대(영덕)","r":"당진영덕선","t":"임대"},{"n":"문의청남대(청주)","r":"당진영덕선","t":"임대"},{"n":"밀양영남루(울산)","r":"함양울산선","t":"임대"},{"n":"밀양영남루(함양)","r":"함양울산선","t":"임대"},{"n":"백양사(순천)","r":"호남선","t":"임대"},{"n":"백양사(천안)","r":"호남선","t":"임대"},{"n":"벌곡(논산)","r":"호남지선","t":"임대"},{"n":"벌곡(대전)","r":"호남지선","t":"임대"},{"n":"보성녹차(순천)","r":"남해선","t":"임대"},{"n":"보성녹차(영암)","r":"남해선","t":"임대"},{"n":"부안고려청자(목포)","r":"서해안선","t":"임대"},{"n":"부안고려청자(서울)","r":"서해안선","t":"임대"},{"n":"부여백제(공주)","r":"서천공주선","t":"임대"},{"n":"부여백제(서천)","r":"서천공주선","t":"임대"},{"n":"사천(부산)","r":"남해선","t":"임대"},{"n":"사천(순천)","r":"남해선","t":"임대"},{"n":"산청(대전)","r":"대전통영선","t":"임대"},{"n":"산청(통영)","r":"대전통영선","t":"임대"},{"n":"서부산(순천)","r":"남해제2지선","t":"민자"},{"n":"서산(목포)","r":"서해안선","t":"임대"},{"n":"서산(서울)","r":"서해안선","t":"임대"},{"n":"서여주(양평)","r":"중부내륙선","t":"임대"},{"n":"서여주(창원)","r":"중부내륙선","t":"임대"},{"n":"서울만남(부산)","r":"경부선","t":"임대"},{"n":"서천(목포)","r":"서해안선","t":"임대"},{"n":"서천(서울)","r":"서해안선","t":"임대"},{"n":"선산(양평)","r":"중부내륙선","t":"임대"},{"n":"선산(창원)","r":"중부내륙선","t":"임대"},{"n":"섬진강(부산)","r":"남해선","t":"임대"},{"n":"섬진강(순천)","r":"남해선","t":"임대"},{"n":"성주(양평)","r":"중부내륙선","t":"임대"},{"n":"성주(창원)","r":"중부내륙선","t":"임대"},{"n":"속리산(청주)","r":"당진영덕선","t":"임대"},{"n":"순천(순천)","r":"호남선","t":"임대"},{"n":"시흥하늘","r":"수도권제1순환선","t":"민자"},{"n":"신탄진(서울)","r":"경부선","t":"임대"},{"n":"안동(부산)","r":"중앙선","t":"임대"},{"n":"안동(춘천)","r":"중앙선","t":"임대"},{"n":"안산","r":"영동선","t":"민자"},{"n":"안성(부산)","r":"경부선","t":"임대"},{"n":"안성(서울)","r":"경부선","t":"임대"},{"n":"안성맞춤(제천)","r":"평택제천선","t":"임대"},{"n":"안성맞춤(평택)","r":"평택제천선","t":"임대"},{"n":"양산(서울)","r":"경부선","t":"임대"},{"n":"언양(서울)","r":"경부선","t":"임대"},{"n":"여주(강릉)","r":"영동선","t":"임대"},{"n":"여주(인천)","r":"영동선","t":"임대"},{"n":"영덕(영덕)","r":"포항영덕선","t":"임대"},{"n":"영산(창원)","r":"중부내륙선","t":"임대"},{"n":"영천(대구)","r":"대구포항선","t":"임대"},{"n":"영천(포항)","r":"대구포항선","t":"임대"},{"n":"예산(당진)","r":"당진영덕선","t":"임대"},{"n":"예산(대전)","r":"당진영덕선","t":"임대"},{"n":"오수(순천)","r":"순천완주선","t":"임대"},{"n":"오수(완주)","r":"순천완주선","t":"임대"},{"n":"오창(남이)","r":"중부선","t":"임대"},{"n":"오창(하남)","r":"중부선","t":"임대"},{"n":"옥계(속초)","r":"동해선","t":"임대"},{"n":"옥산(부산)","r":"경부선","t":"임대"},{"n":"옥천(부산)","r":"경부선","t":"임대"},{"n":"옥천(서울)","r":"경부선","t":"임대"},{"n":"옥천만남","r":"경부선","t":"민자"},{"n":"와촌(포항)","r":"대구포항선","t":"임대"},{"n":"외동(부산)","r":"울산포항선","t":"임대"},{"n":"외동(영덕)","r":"울산포항선","t":"임대"},{"n":"용인(강릉)","r":"영동선","t":"임대"},{"n":"용인(인천)","r":"영동선","t":"임대"},{"n":"울주(울산)","r":"밀양울산선","t":"임대"},{"n":"울주(함양)","r":"밀양울산선","t":"임대"},{"n":"원주(부산)","r":"중앙선","t":"임대"},{"n":"원주(춘천)","r":"중앙선","t":"임대"},{"n":"음성(남이)","r":"중부선","t":"임대"},{"n":"음성(하남)","r":"중부선","t":"임대"},{"n":"의성(영덕)","r":"당진영덕선","t":"임대"},{"n":"의성(청주)","r":"당진영덕선","t":"임대"},{"n":"이서(순천)","r":"호남선","t":"임대"},{"n":"이서(천안)","r":"호남선","t":"임대"},{"n":"이천(남이)","r":"중부선","t":"임대"},{"n":"이천쌀(하남)","r":"중부선","t":"임대"},{"n":"익산미륵사지(순천)","r":"호남선","t":"임대"},{"n":"익산미륵사지(천안)","r":"호남선","t":"임대"},{"n":"입장거봉포도(서울)","r":"경부선","t":"임대"},{"n":"장유(서부산)","r":"남해제2지선","t":"임대"},{"n":"장흥정남진","r":"남해선","t":"임대"},{"n":"정읍녹두장군(순천)","r":"호남선","t":"임대"},{"n":"정읍녹두장군(천안)","r":"호남선","t":"임대"},{"n":"주암(순천)","r":"호남선","t":"임대"},{"n":"주암(천안)","r":"호남선","t":"임대"},{"n":"죽암(부산)","r":"경부선","t":"임대"},{"n":"죽암(서울)","r":"경부선","t":"임대"},{"n":"죽전(서울)","r":"경부선","t":"임대"},{"n":"지리산(광주)","r":"광주대구선","t":"임대"},{"n":"지리산(대구)","r":"광주대구선","t":"임대"},{"n":"진안마이산(익산)","r":"익산장수선","t":"임대"},{"n":"진안마이산(장수)","r":"익산장수선","t":"임대"},{"n":"진영(부산)","r":"남해선","t":"민자"},{"n":"진영(순천)","r":"남해선","t":"임대"},{"n":"진주(부산)","r":"남해선","t":"임대"},{"n":"처인","r":"세종포천선","t":"임대"},{"n":"천등산(제천)","r":"평택제천선","t":"임대"},{"n":"천등산(평택)","r":"평택제천선","t":"임대"},{"n":"천안삼거리(서울)","r":"경부선","t":"임대"},{"n":"천안호두(부산)","r":"경부선","t":"임대"},{"n":"청송(영덕)","r":"당진영덕선","t":"임대"},{"n":"청송(청주)","r":"당진영덕선","t":"임대"},{"n":"청주(서울)","r":"경부선","t":"임대"},{"n":"청통(대구)","r":"대구포항선","t":"임대"},{"n":"추풍령(부산)","r":"경부선","t":"임대"},{"n":"추풍령(서울)","r":"경부선","t":"임대"},{"n":"춘천(부산)","r":"중앙선","t":"임대"},{"n":"춘향(순천)","r":"순천완주선","t":"임대"},{"n":"춘향(완주)","r":"순천완주선","t":"임대"},{"n":"충주(양평)","r":"중부내륙선","t":"임대"},{"n":"충주(창원)","r":"중부내륙선","t":"임대"},{"n":"치악(부산)","r":"중앙선","t":"임대"},{"n":"치악(춘천)","r":"중앙선","t":"임대"},{"n":"칠곡(부산)","r":"경부선","t":"임대"},{"n":"칠곡(서울)","r":"경부선","t":"임대"},{"n":"칠서(양평)","r":"중부내륙선","t":"임대"},{"n":"통도사(부산)","r":"경부선","t":"임대"},{"n":"평사(부산)","r":"경부선","t":"임대"},{"n":"평창(강릉)","r":"영동선","t":"임대"},{"n":"평창(인천)","r":"영동선","t":"민간"},{"n":"평택","r":"평택제천선","t":"민자"},{"n":"포항(포항)","r":"포항영덕선","t":"임대"},{"n":"하남드림","r":"중부선","t":"전문업종임대"},{"n":"함안(부산)","r":"남해선","t":"임대"},{"n":"함안(순천)","r":"남해선","t":"임대"},{"n":"함양(대전)","r":"대전통영선","t":"임대"},{"n":"함양(통영)","r":"대전통영선","t":"임대"},{"n":"함평나비(광주)","r":"무안광주선","t":"임대"},{"n":"함평나비(무안)","r":"무안광주선","t":"임대"},{"n":"함평천지(목포)","r":"서해안선","t":"임대"},{"n":"함평천지(서울)","r":"서해안선","t":"임대"},{"n":"행담도","r":"서해안선","t":"민자"},{"n":"현풍(대구)","r":"중부내륙지선","t":"임대"},{"n":"현풍(창원)","r":"중부내륙지선","t":"임대"},{"n":"홍성(목포)","r":"서해안선","t":"임대"},{"n":"홍성(서울)","r":"서해안선","t":"임대"},{"n":"홍천(서울)","r":"서울양양선","t":"임대"},{"n":"홍천(양양)","r":"서울양양선","t":"임대"},{"n":"홍천강(춘천)","r":"중앙선","t":"임대"},{"n":"화서(영덕)","r":"당진영덕선","t":"임대"},{"n":"화성(목포)","r":"서해안선","t":"임대"},{"n":"화성(서울)","r":"서해안선","t":"임대"},{"n":"황간(부산)","r":"경부선","t":"임대"},{"n":"황간(서울)","r":"경부선","t":"임대"},{"n":"황전(순천)","r":"순천완주선","t":"임대"},{"n":"황전(완주)","r":"순천완주선","t":"임대"},{"n":"횡성(강릉)","r":"영동선","t":"임대"},{"n":"횡성(인천)","r":"영동선","t":"임대"}];
+      function rEsc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+      function rStyle(t){if(t==='민자'||t==='민간')return 'background:#fff7ed;color:#c2410c;';if(t==='전문업종임대')return 'background:#f5f3ff;color:#7c3aed;';return 'background:#f9fafb;color:#4b5563;';}
+      function renderRest(q){
+        var el=document.getElementById('rest-list'),ce=document.getElementById('rest-count');
+        if(!el)return;
+        var lq=(q||'').trim().toLowerCase();
+        var items=lq?RESTS.filter(function(x){return x.n.toLowerCase().indexOf(lq)>=0||x.r.toLowerCase().indexOf(lq)>=0;}):RESTS;
+        if(!items.length){el.innerHTML='<p style="text-align:center;color:#9ca3af;font-size:13px;padding:24px 0;">검색 결과가 없습니다.</p>';if(ce)ce.textContent='0곳';return;}
+        var byR={};items.forEach(function(x){if(!byR[x.r])byR[x.r]=[];byR[x.r].push(x);});
+        var routes=Object.keys(byR).sort(),h='';
+        routes.forEach(function(route){
+          var ps=byR[route];
+          h+='<div style="margin-bottom:14px"><div style="font-size:11px;font-weight:600;color:#6b7280;margin-bottom:5px;">'+rEsc(route)+' <span style="font-weight:400;color:#9ca3af;">('+ps.length+'곳)</span></div>';
+          ps.forEach(function(x){h+='<div style="display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:#fff;border:1px solid #f3f4f6;border-radius:8px;margin-bottom:3px;"><span style="font-size:13px;color:#1f2937;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">'+rEsc(x.n)+'</span><span style="font-size:11px;padding:2px 7px;border-radius:999px;flex-shrink:0;margin-left:8px;'+rStyle(x.t)+'">'+rEsc(x.t)+'</span></div>';});
+          h+='</div>';
+        });
+        el.innerHTML=h;
+        if(ce)ce.textContent='총 '+items.length+'곳 · '+routes.length+'개 노선';
+      }
+      renderRest('');
+      var si=document.getElementById('rest-search');
+      if(si)si.addEventListener('input',function(){renderRest(this.value);});
+    })();
+    (function () {
+      var btns = document.querySelectorAll('.tab-btn');
+      var panels = document.querySelectorAll('.tab-panel');
+
+      btns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          btns.forEach(function (b) {
+            b.style.background = '#fff';
+            b.style.color = '#4b5563';
+            b.style.borderColor = '#e5e7eb';
+            b.setAttribute('aria-selected', 'false');
+          });
+          btn.style.background = '#1d4ed8';
+          btn.style.color = '#fff';
+          btn.style.borderColor = '#1d4ed8';
+          btn.setAttribute('aria-selected', 'true');
+          panels.forEach(function (p) { p.classList.remove('active'); });
+          document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
