@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>고속도로 편의정보 | 교통상황·휴게소·주유소·통행료</title>
+  <title>고속도로 편의정보 - 휴게소 검색·교통상황·주유소·통행료 공식 서비스 안내</title>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9883814622945775" crossorigin="anonymous"></script>
-  <meta name="description" content="고속도로 교통상황·CCTV·휴게소·주유소·전기차 충전소·통행료 공식 서비스 바로가기. 국가교통정보센터·한국도로공사·오피넷·무공해차 통합누리집 안내.">
+  <meta name="description" content="전국 고속도로 휴게소 215곳을 이름과 노선으로 검색하고, 교통상황·CCTV, 주유소 유가, 전기차 충전소, 통행료·하이패스 조회를 위한 공식 서비스를 한곳에서 안내합니다. 공공데이터 출처와 기준일 표기, 이용 팁 포함.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://chowane.github.io/lowkey-road/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="고속도로 편의정보 | 교통상황·휴게소·주유소·통행료">
-  <meta property="og:description" content="고속도로 교통상황·CCTV·휴게소·주유소·전기차 충전소·통행료 공식 서비스 바로가기 안내.">
+  <meta property="og:title" content="고속도로 편의정보 - 휴게소 검색·교통상황·주유소·통행료 공식 서비스 안내">
+  <meta property="og:description" content="전국 고속도로 휴게소 215곳을 이름과 노선으로 검색하고, 교통상황·CCTV, 주유소 유가, 전기차 충전소, 통행료·하이패스 조회를 위한 공식 서비스를 한곳에서 안내합니다. 공공데이터 출처와 기준일 표기, 이용 팁 포함.">
   <meta property="og:url" content="https://chowane.github.io/lowkey-road/">
   <meta property="og:locale" content="ko_KR">
   <script src="https://cdn.tailwindcss.com/3.4.1"></script>
@@ -81,6 +81,29 @@
     ]
   }
   </script>
+<style id="lk-style">
+.lk-guide,.lk-footer{box-sizing:border-box;max-width:680px;margin:28px auto 0;padding:0 16px;font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+.lk-guide{background:#fff;color:#1f2937;border:1px solid #e5e7eb;border-radius:16px;padding:22px 18px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.lk-guide h2{font-size:1.2rem;font-weight:800;margin:0 0 .6rem;color:#111827}
+.lk-guide h3{font-size:1.02rem;font-weight:700;margin:1.5rem 0 .4rem;color:#111827;padding-left:.5rem;border-left:4px solid var(--lk-accent,#4f46e5)}
+.lk-guide h4{font-size:.95rem;font-weight:700;margin:1rem 0 .15rem;color:#1f2937}
+.lk-guide p,.lk-guide li{font-size:.92rem;color:#374151}
+.lk-guide p{margin:.5rem 0}
+.lk-guide ul,.lk-guide ol{margin:.5rem 0 .5rem 1.25rem;padding:0}
+.lk-guide ul{list-style:disc}.lk-guide ol{list-style:decimal}
+.lk-guide li{margin:.25rem 0}
+.lk-guide a{color:var(--lk-accent,#4f46e5);text-decoration:underline}
+.lk-guide .lk-note{background:#f9fafb;border:1px solid #e5e7eb;border-radius:10px;padding:.6rem .8rem;font-size:.85rem}
+.lk-guide .lk-meta{font-size:.78rem;color:#6b7280;margin-top:1.4rem;border-top:1px solid #f3f4f6;padding-top:.7rem}
+.lk-tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:.6rem 0}
+.lk-guide table{border-collapse:collapse;width:100%;min-width:420px;font-size:.84rem}
+.lk-guide th,.lk-guide td{border:1px solid #e5e7eb;padding:.4rem .55rem;text-align:left;vertical-align:top;color:#374151}
+.lk-guide th{background:#f3f4f6;font-weight:700;color:#111827}
+.lk-footer{text-align:center;font-size:.8rem;color:#6b7280;padding-bottom:36px}
+.lk-footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem .9rem;margin:.9rem 0 .5rem}
+.lk-footer a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.lk-footer p{margin:.25rem 0;font-size:.78rem;opacity:.9}
+</style>
 </head>
 <body class="bg-gray-50 min-h-screen">
 
@@ -300,14 +323,71 @@
   </section>
 
     <!-- 푸터 -->
-    <footer class="mt-8 pt-4 border-t border-gray-200 text-center">
-      <p class="text-xs text-gray-400">이 사이트는 개인이 운영하는 비공식 편의 안내 사이트입니다.</p>
-      <p class="text-xs text-gray-400 mt-0.5">공식 기관과 무관하며 광고 수익이 발생할 수 있습니다.</p>
-      <p class="text-xs text-gray-400 mt-1">
-        <a href="privacy.html" class="underline">개인정보처리방침</a>
-        &middot; &copy; 2026 고속도로 편의정보
-      </p>
-    </footer>
+    <!-- lk-guide:start -->
+<section class="lk-guide" style="--lk-accent:#1d4ed8" id="guide">
+<h2>고속도로 이용 팁 · 공식 서비스 활용법 · 자주 묻는 질문</h2>
+<h3>이 사이트가 제공하는 것</h3>
+<p>고속도로 편의정보는 크게 네 가지 영역으로 구성됩니다. <strong>교통·CCTV</strong> 탭은 국가교통정보센터와 한국도로공사의 실시간 교통정보로, <strong>휴게소</strong> 탭은 전국 휴게소 215곳(30개 노선)을 이름·노선으로 검색하는 목록으로, <strong>주유·충전</strong> 탭은 오피넷과 무공해차 통합누리집으로, <strong>통행료</strong> 탭은 하이패스와 한국도로공사 통행료 조회로 연결합니다.</p>
+<h3>휴게소 검색 사용법</h3>
+<ol>
+  <li><strong>휴게소</strong> 탭을 누르고 검색창에 휴게소 이름(예: &quot;강릉&quot;)이나 노선 이름(예: &quot;영동선&quot;)을 입력합니다.</li>
+  <li>입력과 동시에 목록이 걸러지며 위쪽의 &quot;전체 N곳 · M개 노선&quot; 표시가 검색된 개수로 바뀝니다.</li>
+  <li>같은 이름의 휴게소가 상행·하행으로 나뉜 경우 괄호 안의 방향(예: 강릉(강릉), 강릉(인천))을 확인합니다.</li>
+  <li>영업시간, 메뉴, 주유·충전 가능 여부 등 상세 정보는 한국도로공사 공식 사이트에서 확인합니다.</li>
+</ol>
+<p>휴게소 목록은 한국도로공사가 공공데이터포털에 개방한 &quot;휴게소 현황&quot; 파일(이용허락범위 제한 없음, 기준일 2026-08-28)을 정리한 것입니다. 이후 신설되거나 폐쇄·이전된 휴게소는 반영되지 않았을 수 있습니다.</p>
+<h3>상황별로 어떤 공식 서비스를 쓰나요?</h3>
+<div class="lk-tablewrap"><table><thead><tr><th>궁금한 것</th><th>추천 서비스</th><th>이용 포인트</th></tr></thead>
+<tbody>
+<tr><td>지금 도로 상황, 정체 구간, CCTV</td><td>국가교통정보센터(its.go.kr)</td><td>지도·노선별로 교통 흐름과 CCTV 영상을 확인</td></tr>
+<tr><td>공사·사고·긴급 상황</td><td>한국도로공사(ex.co.kr)</td><td>고속도로 공사정보와 안내, 긴급 연락처 확인</td></tr>
+<tr><td>주유소 가격 비교</td><td>오피넷(opinet.co.kr)</td><td>고속도로 주유소의 현재 유가 비교</td></tr>
+<tr><td>전기·수소차 충전소</td><td>무공해차 통합누리집(ev.or.kr)</td><td>충전소 위치와 운영 현황 확인</td></tr>
+<tr><td>통행료 계산·미납 조회</td><td>하이패스(hipass.co.kr), 한국도로공사</td><td>출발지·도착지 통행료 조회와 미납 납부</td></tr>
+</tbody></table></div>
+<h3>장거리 운전 전 점검 팁</h3>
+<ul>
+  <li>출발 전 교통정보와 기상 상황을 확인하고, 귀성·귀경·연휴에는 출발 시간을 분산하는 것이 좋습니다.</li>
+  <li>졸음운전은 대형 사고의 주요 원인으로, 흔히 2시간 운전마다 휴식하는 것이 권장됩니다. 휴게소와 졸음쉼터를 경로상에서 미리 파악해 두세요.</li>
+  <li>전기차는 출발 전 경로상 충전소 위치와 운영 현황을 확인하고, 충전소가 혼잡할 때를 대비해 여유 있게 계획하세요.</li>
+  <li>하이패스 단말기 충전 잔액과 카드 유효기간을 미리 확인하면 요금소 통과 시 혼란을 줄일 수 있습니다.</li>
+</ul>
+<h3>통행료 미납 조회 시 주의하세요</h3>
+<p>통행료 미납 조회·납부는 반드시 한국도로공사 공식 하이패스 사이트(hipass.co.kr)에서만 하세요. 문자 메시지나 비공식 사이트의 링크를 눌러 개인정보나 카드 정보를 입력하면 피해가 발생할 수 있습니다. 이 사이트에서도 납부를 대행하거나 개인정보를 받지 않습니다.</p>
+<h3>자주 묻는 질문</h3>
+<div class="lk-faq">
+<h4>Q. 실시간 교통상황은 이 사이트에서 볼 수 있나요?</h4>
+<p>아니요. 실시간 정보는 국가교통정보센터(its.go.kr)와 한국도로공사(ex.co.kr)에서 확인하세요. 이 사이트는 해당 서비스로 연결하는 안내만 제공합니다.</p>
+<h4>Q. 휴게소 정보는 얼마나 최신인가요?</h4>
+<p>한국도로공사가 공개한 휴게소 현황 데이터(기준일 2026년 8월 28일)를 기준으로 합니다. 영업시간이나 입점 업체 등 세부 정보는 공식 사이트에서 확인하세요.</p>
+<h4>Q. 같은 이름의 휴게소가 두 개씩 나오는 이유는 무엇인가요?</h4>
+<p>고속도로는 상행과 하행 방향에 각각 휴게소가 있는 경우가 많아 방향별로 따로 표시됩니다. 괄호 안 지명으로 방향을 구분하세요.</p>
+<h4>Q. 고속도로 주유소 가격은 일반 주유소보다 비싼가요?</h4>
+<p>일반적으로 차이가 있을 수 있으나 시기와 지역에 따라 다르므로 오피넷에서 현재 가격을 직접 비교하는 것이 가장 정확합니다.</p>
+<h4>Q. 전기차 충전소 정보는 어디서 확인하나요?</h4>
+<p>환경부의 무공해차 통합누리집(ev.or.kr)에서 고속도로를 포함한 충전소 위치와 운영 현황을 확인할 수 있습니다.</p>
+<h4>Q. 통행료 미납 문자를 받았는데 어떻게 확인하나요?</h4>
+<p>문자의 링크를 누르지 말고 한국도로공사 하이패스 공식 사이트(hipass.co.kr)에 직접 접속해 조회하세요.</p>
+<h4>Q. 이 사이트는 공식 사이트인가요?</h4>
+<p>아닙니다. 개인이 운영하는 비공식 편의 안내 사이트이며 한국도로공사 등 공식 기관과 무관합니다.</p>
+</div>
+<p class="lk-note">이 사이트는 참고용 비공식 안내입니다. 실시간 정보와 최종 확인은 반드시 공식 서비스에서 하세요.</p>
+<p class="lk-meta">이 안내문은 2026-12-20 기준으로 작성되었습니다. 제도·요율은 개정될 수 있으니 중요한 결정 전에는 반드시 공식 기관의 최신 안내를 확인하세요.</p>
+</section>
+<!-- lk-guide:end -->
+<!-- lk-footer:start -->
+<footer class="lk-footer">
+  <nav aria-label="사이트 정보">
+    <a href="about.html">소개</a>
+    <a href="privacy.html">개인정보처리방침</a>
+    <a href="contact.html">문의</a>
+    <a href="terms.html">이용약관</a>
+    <a href="/">다른 계산기·도구 모음</a>
+  </nav>
+  <p>개인이 운영하는 비공식 편의 안내 사이트입니다. 공식 기관과 무관하며 실시간 정보는 공식 사이트에서 확인하세요.</p>
+  <p>© 2026 고속도로 편의정보 · 개인이 운영하는 무료 정보·도구 사이트입니다.</p>
+</footer>
+<!-- lk-footer:end -->
   </div>
 
   <script>
